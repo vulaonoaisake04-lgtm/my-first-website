@@ -1,0 +1,108 @@
+<div class="accommodation-section">
+
+<h2>Our Accommodations</h2>
+
+<div class="container">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511">
+<h3>Ocean View Villa</h3>
+<p>Enjoy a private luxury villa with a balcony and breathtaking ocean views.</p>
+<h4>$450 / Night</h4>
+<button>Book Now</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2">
+<h3>Beachfront Suite</h3>
+<p>Luxury suite just steps away from the beach with stunning sea views.</p>
+<h4>$380 / Night</h4>
+<button>Book Now</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1590490360182-c33d57733427">
+<h3>Garden Bungalow</h3>
+<p>Cozy bungalow surrounded by tropical gardens for a peaceful stay.</p>
+<h4>$250 / Night</h4>
+<button>Book Now</button>
+</div>
+
+</div>
+
+</div>
+
+<style>
+
+.accommodation-section{
+background-image:url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e");
+background-size:cover;
+background-position:center;
+padding:60px 20px;
+text-align:center;
+}
+
+.accommodation-section h2{
+color:white;
+font-size:32px;
+margin-bottom:40px;
+}
+
+.container{
+display:flex;
+justify-content:center;
+gap:25px;
+flex-wrap:wrap;
+}
+
+.card{
+background:white;
+width:280px;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 6px 15px rgba(0,0,0,0.3);
+transition:transform 0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+.card img{
+width:100%;
+height:180px;
+object-fit:cover;
+}
+
+.card h3{
+color:#0077b6;
+margin:10px;
+}
+
+.card p{
+padding:0 15px;
+color:#555;
+font-size:14px;
+}
+
+.card h4{
+color:#0096c7;
+margin:10px;
+}
+
+button{
+background:#0096c7;
+color:white;
+border:none;
+padding:10px 20px;
+margin-bottom:20px;
+border-radius:5px;
+cursor:pointer;
+font-size:14px;
+}
+
+button:hover{
+background:#0077b6;
+}
+
+</style>

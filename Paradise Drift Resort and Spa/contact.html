@@ -1,0 +1,111 @@
+<div class="contact-section">
+
+<h2>Contact Paradise Drift Resort & Spa</h2>
+
+<p>If you have any questions or want to make a reservation, feel free to contact us:</p>
+
+<p><strong>Email:</strong> info@paradisedrift.com</p>
+<p><strong>Phone:</strong> +679 900 0000</p>
+
+<form class="contact-form">
+
+<label for="name">Your Name</label><br>
+<input type="text" id="name" name="name" placeholder="Enter your full name" required><br><br>
+
+<label for="email">Your Email</label><br>
+<input type="email" id="email" name="email" placeholder="Enter your email address" required><br><br>
+
+<label for="message">Message</label><br>
+<textarea id="message" name="message" placeholder="Write your message here" rows="5" required></textarea><br><br>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</div>
+
+<style>
+/* Container with animated gradient overlay */
+.contact-section{
+position:relative;
+padding:50px 20px;
+text-align:center;
+font-family:Arial, sans-serif;
+color:white;
+overflow:hidden;
+background: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1470&q=80') no-repeat center center fixed;
+background-size: cover;
+}
+
+/* Animated gradient overlay */
+.contact-section::before{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background: linear-gradient(270deg, rgba(0,150,199,0.6), rgba(0,200,150,0.6), rgba(255,200,59,0.6), rgba(0,150,199,0.6));
+background-size:800% 800%;
+animation: gradientAnimation 20s ease infinite;
+z-index:0;
+}
+
+@keyframes gradientAnimation {
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+/* Ensure content stays on top */
+.contact-section *{
+position: relative;
+z-index:1;
+}
+
+.contact-section h2{
+color:#ffdd59;
+margin-bottom:20px;
+font-size:36px;
+text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+}
+
+.contact-section p{
+color:white;
+font-size:16px;
+margin:5px 0;
+}
+
+.contact-form{
+max-width:500px;
+margin:30px auto;
+text-align:left;
+}
+
+.contact-form input,
+.contact-form textarea{
+width:100%;
+padding:12px;
+border-radius:6px;
+border:1px solid #ccc;
+font-size:14px;
+resize:none;
+}
+
+.contact-form button{
+background:#ffdd59;
+color:#0077b6;
+border:none;
+padding:12px 25px;
+border-radius:6px;
+cursor:pointer;
+font-size:16px;
+margin-top:10px;
+transition: background 0.3s, color 0.3s;
+}
+
+.contact-form button:hover{
+background:#0077b6;
+color:#ffdd59;
+}
+</style>

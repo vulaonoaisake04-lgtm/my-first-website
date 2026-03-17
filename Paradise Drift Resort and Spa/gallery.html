@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Resort Gallery</title>
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1470&q=80') no-repeat center center fixed;
+    background-size: cover;
+    color:white;
+}
+
+header{
+    background: rgba(0,150,199,0.85);
+    color:white;
+    text-align:center;
+    padding:30px 20px;
+}
+
+header h1{
+    margin:0;
+}
+
+header p{
+    margin-top:10px;
+    font-size:18px;
+}
+
+.gallery-container{
+    width:90%;
+    max-width:1200px;
+    margin:40px auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(280px,1fr));
+    gap:20px;
+}
+
+.gallery-item{
+    background: rgba(255,255,255,0.95);
+    color:#333;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 4px 15px rgba(0,0,0,0.3);
+    text-align:center;
+    transition:transform 0.3s;
+}
+
+.gallery-item:hover{
+    transform:scale(1.05);
+}
+
+.gallery-item img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.gallery-item h3{
+    color:#0077b6;
+    margin:10px 0 5px 0;
+}
+
+.gallery-item p{
+    padding:0 10px 15px 10px;
+    font-size:14px;
+    color:#555;
+}
+
+footer{
+    background: rgba(0,0,0,0.85);
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:40px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Paradise Drift Resort & Spa Gallery</h1>
+<p>Explore our beautiful resort, beaches, and tropical surroundings</p>
+</header>
+
+<div class="gallery-container">
+
+<div class="gallery-item">
+<img src="https://images.unsplash.com/photo-1605148517575-3cc146936f38?w=500&auto=format&fit=crop&q=60" alt="Beachfront View">
+<h3>Beachfront View</h3>
+<p>Enjoy pristine white sand beaches and crystal-clear waters just steps from your villa.</p>
+</div>
+
+<div class="gallery-item">
+<img src="https://images.unsplash.com/photo-1651513210983-d61fe4ada724?w=500&auto=format&fit=crop&q=60" alt="Ocean View Villa">
+<h3>Ocean View Villa</h3>
+<p>Relax in luxury villas with private balconies overlooking the breathtaking ocean.</p>
+</div>
+
+<div class="gallery-item">
+<img src="https://plus.unsplash.com/premium_photo-1738099068528-c806bfe80d5f?w=500&auto=format&fit=crop&q=60" alt="Infinity Pool">
+<h3>Infinity Pool</h3>
+<p>Swim and unwind in our infinity pool surrounded by tropical scenery.</p>
+</div>
+
+<div class="gallery-item">
+<img src="https://plus.unsplash.com/premium_photo-1671358446946-8bd43ba08a6a?w=500&auto=format&fit=crop&q=60" alt="Resort Dining">
+<h3>Fine Dining</h3>
+<p>Experience gourmet meals in our restaurants, offering local and international cuisine.</p>
+</div>
+
+<div class="gallery-item">
+<img src="https://images.unsplash.com/photo-1677886197692-483d0c53e9b5?w=500&auto=format&fit=crop&q=60" alt="Tropical Garden">
+<h3>Tropical Gardens</h3>
+<p>Stroll through lush gardens surrounding our resort for a serene escape into nature.</p>
+</div>
+
+<div class="gallery-item">
+<img src="https://plus.unsplash.com/premium_photo-1673292293042-cafd9c8a3ab3?w=500&auto=format&fit=crop&q=60" alt="Island Tours">
+<h3>Island Tours</h3>
+<p>Explore nearby islands, coral reefs, and hidden beaches with our guided tours.</p>
+</div>
+
+<div class="gallery-item">
+<img src="https://plus.unsplash.com/premium_photo-1681922761181-ee59fa91edc7?w=500&auto=format&fit=crop&q=60" alt="Spa & Wellness">
+<h3>Spa & Wellness</h3>
+<p>Indulge in rejuvenating spa treatments that relax both body and mind.</p>
+</div>
+
+<div class="gallery-item">
+<img src="https://images.unsplash.com/photo-1765978372751-aa89dc6d30e5?w=500&auto=format&fit=crop&q=60" alt="Resort Sunset">
+<h3>Resort Sunset</h3>
+<p>End your day with spectacular sunsets over the ocean, perfect for memorable photos.</p>
+</div>
+
+</div>
+
+<footer>
+© Paradise Drift Resort & Spa
+</footer>
+
+</body>
+</html>
